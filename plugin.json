@@ -1,0 +1,32 @@
+{
+  "$schema": "https://acode.app/schema/plugin/v0.1.0.json",
+  "id": "acode.plugin.betterpinchzoom",
+  "name": "Better Pinch Zoom",
+  "main": "main.js",
+  "version": "2.4.2",
+  "readme": "readme.md",
+  "changelogs": "changelogs.md",
+  "repository": "https://github.com/NanduBit/Acode-Plugin-Pinch-Zoom.git",
+  "icon": "icon.png",
+  "files": [],
+  "minVersionCode": 290,
+  "license": "MIT",
+  "keywords": [
+    "pinch zoom",
+    "zoom"
+  ],
+  "price": 0,
+  "permissions": [],
+  "author": {
+    "name": "NanduBit",
+    "email": "nandufrlol@gmail.com",
+    "github": "NanduBit"
+  },
+  "contributors": [
+    {
+      "name": "dev sourav",
+      "github": "Sou6900",
+      "role": "Original greedy capitalist scum"
+    }
+  ]
+}
