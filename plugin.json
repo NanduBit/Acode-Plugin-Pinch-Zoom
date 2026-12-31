@@ -3,7 +3,7 @@
   "id": "acode.plugin.betterpinchzoom",
   "name": "Better Pinch Zoom",
   "main": "main.js",
-  "version": "2.4.2",
+  "version": "2.4.3",
   "readme": "readme.md",
   "changelogs": "changelogs.md",
   "repository": "https://github.com/NanduBit/Acode-Plugin-Pinch-Zoom.git",
